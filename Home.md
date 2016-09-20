@@ -5,6 +5,9 @@ Welcome to the Auto_Completion wiki!
 
 # Set up WebServer and MySql
 when downloaded XAMP, start apache and Mysql
+
+![](https://github.com/flygan1988/Auto_Completion/blob/master/XMAP.jpg)
+
 Note:
 1.You should create a database named test and a table(starting_phrase varchar, following_word varchar, count int) in test.
 2.You should let MySql be operated by remote clients.
