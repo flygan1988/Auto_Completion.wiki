@@ -41,6 +41,7 @@ $ hadoop jar jarname.jar com/fiu/autocompletion/Driver input output 2 3 4
   4:following_word_size, the most n frequent following words
 
 8.Check if the data has written to the database
+![](https://github.com/flygan1988/Auto_Completion/blob/master/MySqlResult.jpg)
 
-
-
+# Final Result
+![](https://github.com/flygan1988/Auto_Completion/blob/master/QQ截图20160920013517.jpg)
