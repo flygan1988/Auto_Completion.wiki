@@ -15,12 +15,16 @@ Note:
 # Upload source code to hadoop and set up running environment
 1.Create input path
 hdfs dfs -mkdir -p input
+
 2.Put all the files in input
 hdfs dfs -put *.txt input
+
 3.Create MySql Connector jar path
 hdfs dfs -mkdir /mysql
+
 4.Put MySql Connector in /mysql
 hdfs dfs -put mysql-connector-java-bin.jar /mysql
+
 5.Modify Source Code (according to your ip and database configuration)
 DBConfiguration.configureDB(conf2,
  "com.mysql.jdbc.Driver", // driver class
